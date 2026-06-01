@@ -32,8 +32,9 @@ public class Lektion01_Aufgaben {
      * @return Die Fläche des Kreises
      */
     public static double kreisflaeche(double radius) {
-        // TODO: Berechne und gib die Kreisfläche zurück
-        return 0.0;
+
+        return Math.PI *   Math.pow(radius, 2);
+
     }
 
     // ============================================================
@@ -54,8 +55,7 @@ public class Lektion01_Aufgaben {
      * @return Temperatur in Grad Fahrenheit
      */
     public static double celsiusZuFahrenheit(double celsius) {
-        // TODO: Rechne Celsius in Fahrenheit um und gib den Wert zurück
-        return 0.0;
+        return (celsius * 9.0/5.0) + 32;
     }
 
     // ============================================================
@@ -77,8 +77,17 @@ public class Lektion01_Aufgaben {
      * @return Der Betrag der Zahl (>= 0)
      */
     public static int absoluterWert(int zahl) {
-        // TODO: Gib den absoluten Wert zurück (keine Math.abs-Verwendung!)
-        return 0;
+        // TODO: Gib den absoluten Wert zurück (keine Math.abs-Verwendung! verwende den ? operator)
+            return zahl < 0 ? -zahl : zahl;
+            // Alternative mit if-else:
+            /*
+            if (zahl < 0) {
+                return -zahl;
+            } else {
+                return zahl;
+            }
+            */
+
     }
 
     // ============================================================
@@ -99,8 +108,7 @@ public class Lektion01_Aufgaben {
      * @return Der numerische Unicode-Wert des Zeichens
      */
     public static int charZuAscii(char zeichen) {
-        // TODO: Wandle das Zeichen in seinen numerischen Wert um und gib ihn zurück
-        return 0;
+        return (int) zeichen;
     }
 
     // ============================================================
@@ -124,7 +132,7 @@ public class Lektion01_Aufgaben {
      */
     public static boolean istGanzzahl(double wert) {
         // TODO: Gib true zurück, wenn der Wert keine Nachkommastellen hat
-        return false;
+        return wert % 1 == 0;
     }
 
     // ============================================================
@@ -146,7 +154,7 @@ public class Lektion01_Aufgaben {
      */
     public static double rechteckFlaeche(double breite, double hoehe) {
         // TODO: Berechne und gib die Fläche zurück
-        return 0.0;
+        return breite * hoehe;
     }
 
     /**
@@ -164,7 +172,7 @@ public class Lektion01_Aufgaben {
      */
     public static double rechteckUmfang(double breite, double hoehe) {
         // TODO: Berechne und gib den Umfang zurück
-        return 0.0;
+        return 2* (breite + hoehe);
     }
 }
 
