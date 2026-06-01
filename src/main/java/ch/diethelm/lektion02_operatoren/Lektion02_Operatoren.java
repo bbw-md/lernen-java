@@ -16,6 +16,10 @@ package ch.diethelm.lektion02_operatoren;
  */
 public class Lektion02_Operatoren {
 
+    public static void main(String[] args) {
+        starten();
+    }
+
     public static void starten() {
         System.out.println("========================================");
         System.out.println("  LEKTION 02 – Operatoren");

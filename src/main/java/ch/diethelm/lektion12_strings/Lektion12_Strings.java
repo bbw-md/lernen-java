@@ -18,6 +18,10 @@ import java.util.Arrays;
  */
 public class Lektion12_Strings {
 
+    public static void main(String[] args) {
+        starten();
+    }
+
     public static void starten() {
         System.out.println("========================================");
         System.out.println("  LEKTION 12 – Strings & String-Methoden");

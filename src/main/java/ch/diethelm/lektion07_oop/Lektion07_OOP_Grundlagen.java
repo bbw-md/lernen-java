@@ -16,6 +16,10 @@ package ch.diethelm.lektion07_oop;
  */
 public class Lektion07_OOP_Grundlagen {
 
+    public static void main(String[] args) {
+        starten();
+    }
+
     public static void starten() {
         System.out.println("========================================");
         System.out.println("  LEKTION 07 – OOP: Klassen & Objekte");

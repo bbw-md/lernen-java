@@ -15,6 +15,10 @@ package ch.diethelm.lektion04_schleifen;
  */
 public class Lektion04_Schleifen {
 
+    public static void main(String[] args) {
+        starten();
+    }
+
     public static void starten() {
         System.out.println("========================================");
         System.out.println("  LEKTION 04 – Schleifen");

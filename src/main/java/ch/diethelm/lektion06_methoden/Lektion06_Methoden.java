@@ -16,6 +16,10 @@ package ch.diethelm.lektion06_methoden;
  */
 public class Lektion06_Methoden {
 
+    public static void main(String[] args) {
+        starten();
+    }
+
     public static void starten() {
         System.out.println("========================================");
         System.out.println("  LEKTION 06 – Methoden");

@@ -15,6 +15,10 @@ package ch.diethelm.lektion09_interfaces;
  */
 public class Lektion09_Interfaces {
 
+    public static void main(String[] args) {
+        starten();
+    }
+
     public static void starten() {
         System.out.println("========================================");
         System.out.println("  LEKTION 09 – Interfaces & Abstrakte Klassen");

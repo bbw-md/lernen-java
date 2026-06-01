@@ -14,6 +14,10 @@ package ch.diethelm.lektion01_grundlagen;
  */
 public class Lektion01_Grundlagen {
 
+    public static void main(String[] args) {
+        starten();
+    }
+
     public static void starten() {
         System.out.println("========================================");
         System.out.println("  LEKTION 01 – Variablen & Datentypen");

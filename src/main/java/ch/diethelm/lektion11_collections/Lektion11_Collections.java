@@ -19,6 +19,10 @@ import java.util.*;
  */
 public class Lektion11_Collections {
 
+    public static void main(String[] args) {
+        starten();
+    }
+
     public static void starten() {
         System.out.println("========================================");
         System.out.println("  LEKTION 11 – Collections");

@@ -16,6 +16,10 @@ package ch.diethelm.lektion10_exceptions;
  */
 public class Lektion10_Exceptions {
 
+    public static void main(String[] args) {
+        starten();
+    }
+
     public static void starten() {
         System.out.println("========================================");
         System.out.println("  LEKTION 10 – Exception Handling");

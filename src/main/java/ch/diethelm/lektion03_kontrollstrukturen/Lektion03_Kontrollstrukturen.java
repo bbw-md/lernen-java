@@ -13,6 +13,10 @@ package ch.diethelm.lektion03_kontrollstrukturen;
  */
 public class Lektion03_Kontrollstrukturen {
 
+    public static void main(String[] args) {
+        starten();
+    }
+
     public static void starten() {
         System.out.println("========================================");
         System.out.println("  LEKTION 03 – Kontrollstrukturen");

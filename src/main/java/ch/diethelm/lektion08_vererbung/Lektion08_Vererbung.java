@@ -16,6 +16,10 @@ package ch.diethelm.lektion08_vererbung;
  */
 public class Lektion08_Vererbung {
 
+    public static void main(String[] args) {
+        starten();
+    }
+
     public static void starten() {
         System.out.println("========================================");
         System.out.println("  LEKTION 08 – Vererbung");
