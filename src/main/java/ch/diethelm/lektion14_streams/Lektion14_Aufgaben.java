@@ -32,8 +32,10 @@ public class Lektion14_Aufgaben {
      * @return Neue Liste mit nur den geraden Zahlen
      */
     public static List<Integer> filterGerade(List<Integer> zahlen) {
-        // TODO: Verwende stream().filter() um nur gerade Zahlen zurückzugeben
-        return List.of();
+        // Verwende stream().filter() um nur gerade Zahlen zurückzugeben
+        return zahlen.stream()
+                .filter(n -> n % 2 == 0) // Filtert nur gerade Zahlen
+                .toList(); // Sammelt die Ergebnisse in einer neuen Liste;
     }
 
     // ============================================================
@@ -55,7 +57,9 @@ public class Lektion14_Aufgaben {
      */
     public static List<Integer> verdoppeln(List<Integer> zahlen) {
         // TODO: Verwende stream().map() um alle Werte zu verdoppeln
-        return List.of();
+        return zahlen.stream()
+                .filter(n -> n * 2 >= 0) // Filtert nur Werte, die verdoppelt nicht negativ werden (optional, da alle Werte verdoppelt werden sollen);
+                .toList();
     }
 
     // ============================================================

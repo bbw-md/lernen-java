@@ -33,6 +33,7 @@ public class Lektion11_Aufgaben {
      */
     public static List<Integer> duplikateEntfernen(List<Integer> liste) {
         // TODO: Entferne Duplikate mit einem HashSet
+
         return new ArrayList<>();
     }
 

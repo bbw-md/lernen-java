@@ -35,8 +35,8 @@ public class Lektion17_Aufgaben {
      * @return Der grössere der beiden Werte
      */
     public static <T extends Comparable<T>> T maximum(T a, T b) {
-        // TODO: Gib den grösseren Wert zurück
-        return null;
+        //  Gib den grösseren Wert zurück
+        return a.compareTo(b) > 0 ? a : b;
     }
 
     // ============================================================
@@ -60,8 +60,10 @@ public class Lektion17_Aufgaben {
      * @return Eine neue Liste in umgekehrter Reihenfolge
      */
     public static <T> List<T> umkehren(List<T> liste) {
-        // TODO: Erstelle eine neue, umgekehrte Liste
-        return new ArrayList<>();
+        //  Erstelle eine neue, umgekehrte Liste
+         ArrayList<T> newList = new ArrayList<>(liste);
+         Collections.reverse(newList);
+         return newList;
     }
 
     // ============================================================
@@ -82,8 +84,10 @@ public class Lektion17_Aufgaben {
      * @return Das erste Element oder den Standardwert
      */
     public static <T> T erstesOderDefault(List<T> liste, T standard) {
-        // TODO: Gib das erste Element zurück, oder standard wenn leer
-        return null;
+        //  Gib das erste Element zurück, oder standard wenn leer
+        ArrayList<T> newList = new ArrayList<>(liste);
+
+        return newList.isEmpty() ? standard : newList.getFirst();
     }
 
     // ============================================================
@@ -105,8 +109,8 @@ public class Lektion17_Aufgaben {
      * @return Die Summe als double
      */
     public static <T extends Number> double summe(List<T> zahlen) {
-        // TODO: Summiere alle Zahlen via .doubleValue()
-        return 0.0;
+        // Summiere alle Zahlen via .doubleValue()
+        return zahlen.stream().mapToDouble(Number::doubleValue).sum();
     }
 
     // ============================================================
@@ -137,30 +141,32 @@ public class Lektion17_Aufgaben {
      */
     public static class Stack<T> {
 
-        // TODO: Füge ein Feld private List<T> elemente hinzu
+        //  Füge ein Feld private List<T> elemente hinzu
+            private List<T> elemente = new ArrayList<>();
 
         public void push(T element) {
-            // TODO: Element am Ende der Liste hinzufügen
+            //  Element am Ende der Liste hinzufügen
+            elemente.add(element);
         }
 
         public T pop() {
-            // TODO: Letztes Element entfernen und zurückgeben (null wenn leer)
-            return null;
+            //  Letztes Element entfernen und zurückgeben (null wenn leer)
+            return elemente.isEmpty() ? null : elemente.removeLast();
         }
 
         public T peek() {
-            // TODO: Letztes Element zurückgeben ohne es zu entfernen (null wenn leer)
-            return null;
+            //  Letztes Element zurückgeben ohne es zu entfernen (null wenn leer)
+            return elemente.isEmpty() ? null : elemente.getLast();
         }
 
         public boolean isEmpty() {
-            // TODO: true zurückgeben wenn keine Elemente vorhanden
-            return true;
+            //  true zurückgeben wenn keine Elemente vorhanden
+            return elemente.isEmpty();
         }
 
         public int size() {
-            // TODO: Anzahl der Elemente zurückgeben
-            return 0;
+            //  Anzahl der Elemente zurückgeben
+            return elemente.size();
         }
     }
 
@@ -186,7 +192,11 @@ public class Lektion17_Aufgaben {
      */
     public static <K, V> Map<V, K> mapUmkehren(Map<K, V> map) {
         // TODO: Erstelle eine neue Map mit vertauschten Schlüsseln/Werten
-        return new HashMap<>();
+            Map<V, K> umgekehrt = new HashMap<>();
+            for (Map.Entry<K, V> entry : map.entrySet()) {
+                umgekehrt.put(entry.getValue(), entry.getKey());
+            }
+            return umgekehrt;
     }
 }
 
