@@ -24,6 +24,9 @@ public class Bankkonto {
     //   - iban      (String)  – unveränderlich nach Erstellung (final)
     //   - inhaber   (String)
     //   - guthaben  (double)  – Kontostand, anfangs 0.0
+        private final String iban;
+        private final String inhaber;
+        private double guthaben;
 
     // ============================================================
     //  KONSTRUKTOR
@@ -36,8 +39,10 @@ public class Bankkonto {
      * @param inhaber Der Name des Kontoinhabers
      */
     public Bankkonto(String iban, String inhaber) {
-        // TODO: Weise die Parameter den Attributen zu.
-        //       Der Anfangskontostand ist 0.0.
+        // TODO: Weise die Parameter den Attributen zu. Der Anfangskontostand ist 0.0.
+        this.iban = iban;
+        this.inhaber = inhaber;
+        this.guthaben = 0.0;
     }
 
     // ============================================================
@@ -59,7 +64,11 @@ public class Bankkonto {
      * @param betrag Der einzuzahlende Betrag (muss > 0 sein)
      */
     public void einzahlen(double betrag) {
-        // TODO: Erhöhe das Guthaben, wenn der Betrag gültig ist
+        //  Erhöhe das Guthaben, wenn der Betrag gültig ist
+        double newGuthaben = betrag + getGuthaben();
+        if ((betrag > 0)) {
+            setGuthaben(newGuthaben);
+        }
     }
 
     /**
@@ -81,7 +90,13 @@ public class Bankkonto {
      * @return true wenn die Abhebung erfolgreich war, sonst false
      */
     public boolean abheben(double betrag) {
-        // TODO: Reduziere das Guthaben wenn möglich und gib den Erfolg zurück
+        //  Reduziere das Guthaben wenn möglich und gib den Erfolg zurück
+        double newGuthaben = getGuthaben() - betrag;
+        if ((betrag > 0) && betrag <= getGuthaben()) {
+            setGuthaben(newGuthaben);
+            return true;
+
+        }
         return false;
     }
 
@@ -91,20 +106,25 @@ public class Bankkonto {
 
     /** @return Die IBAN des Kontos */
     public String getIban() {
-        // TODO: Gib die IBAN zurück
-        return null;
+        //  Gib die IBAN zurück
+        return this.iban;
     }
 
     /** @return Der Name des Kontoinhabers */
     public String getInhaber() {
-        // TODO: Gib den Inhaber zurück
-        return null;
+        //  Gib den Inhaber zurück
+        return this.inhaber;
     }
 
     /** @return Das aktuelle Guthaben */
     public double getGuthaben() {
-        // TODO: Gib das Guthaben zurück
-        return 0.0;
+        // Gib das Guthaben zurück
+        return this.guthaben;
+    }
+
+    // setter
+    public void setGuthaben(double guthaben) {
+        this.guthaben = guthaben;
     }
 
     // ============================================================
@@ -120,8 +140,9 @@ public class Bankkonto {
      */
     @Override
     public String toString() {
-        // TODO: Gib eine sinnvolle String-Darstellung zurück
-        return "";
+        //  Gib eine sinnvolle String-Darstellung zurück
+        return String.format("Bankkonto{iban='%s', inhaber='%s', guthaben=%.2f}",
+                getIban(), getInhaber(), getGuthaben());
     }
 }
 

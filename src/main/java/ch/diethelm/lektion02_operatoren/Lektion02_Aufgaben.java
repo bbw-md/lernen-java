@@ -33,7 +33,7 @@ public class Lektion02_Aufgaben {
      */
     public static boolean istGerade(int zahl) {
         // TODO: Gib true zurück, wenn die Zahl gerade ist
-        return false;
+        return zahl % 2 == 0;
     }
 
     // ============================================================
@@ -57,7 +57,7 @@ public class Lektion02_Aufgaben {
      */
     public static int maximum(int a, int b) {
         // TODO: Gib das Maximum zurück – verwende den ternären Operator!
-        return 0;
+        return (a > b) ? a : b;
     }
 
     // ============================================================

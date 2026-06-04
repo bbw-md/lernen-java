@@ -40,7 +40,19 @@ public class Lektion03_Aufgaben {
      */
     public static String noteStufe(int punkte) {
         // TODO: Gib die korrekte Notenstufe zurück (verwende if/else if/else)
-        return "";
+        if  (punkte >= 90 && punkte <= 100) {
+            return "Sehr gut";
+        } else if (punkte >= 75 && punkte <= 89) {
+            return "Gut";
+        } else if (punkte >= 60 && punkte <= 74) {
+            return "Genuegend";
+        } else if (punkte >= 45 && punkte <= 59) {
+            return "Ungenuegend";
+        } else if (punkte >= 0 && punkte <= 44) {
+            return "Ungenuegend (sehr schlecht)";
+        } else {
+            return "Ungueltige Punktzahl";
+        }
     }
 
     // ============================================================
@@ -67,6 +79,15 @@ public class Lektion03_Aufgaben {
      */
     public static String tagName(int nummer) {
         // TODO: Gib den Wochentagnamen zurück (switch-Ausdruck empfohlen)
+            switch (nummer) {
+                case 1 -> { return "Montag"; }
+                case 2 -> { return "Dienstag"; }
+                case 3 -> { return "Mittwoch"; }
+                case 4 -> { return "Donnerstag"; }
+                case 5 -> { return "Freitag"; }
+                case 6 -> { return "Samstag"; }
+                case 7 -> { return "Sonntag"; }
+            }
         return "";
     }
 
